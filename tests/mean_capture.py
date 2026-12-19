@@ -16,7 +16,7 @@ def main():
 
     # FOURCC - Four Character Code
     # *"MJPG" - "M", "J", "P", "G" - Motion JPG
-    cap.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*"MJPG"))
+    cap.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter.fourcc(*"MJPG"))
 
     cap.set(cv2.CAP_PROP_FRAME_WIDTH, REQUESTED_WIDTH)
     cap.set(cv2.CAP_PROP_FRAME_HEIGHT, REQUESTED_HEIGHT)
